@@ -1,0 +1,6 @@
+{
+  "name": "CardioCare",
+  "description": "Expert heart care, cardiac diagnostics, specialized cardiology departments, and online appointment scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
